@@ -1,23 +1,19 @@
-# Hi there, I'm Mohamed Yasser (Mido) 👋
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" alt="MOHAMED YASSER — Full-Stack Developer &amp; Systems Thinker, EGYPT · M5+" width="100%"></picture></p>
 
-### 👨‍💻 Full-Stack Developer | Systems Thinker | AI Enthusiast
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About — recent work as a git log graph" width="100%"></picture></p>
 
-I engineer premium digital experiences from the database to the deployment. I believe in writing clean, modular code and solving complex problems with robust architecture.
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 8 tools" width="100%"></picture></p>
 
-* 🌍 **Check out my Portfolio:** [mohamed-yasser-dev.netlify.app](https://mohamed-yasser-dev.netlify.app/)
-* 🧠 **Currently focusing on:** Advanced Web Systems & AI Integration.
-* ⚡ **Fun fact:** I love dissecting how systems work, whether it's software architecture or biological systems!
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 486 commits, 38 PRs, 21 issues, 17 stars, 10 repos" width="49%"></picture><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — TypeScript 64.8%, CSS 15.1%, JavaScript 11.6%, HTML 6.0%, other 2.5%" width="49%"></picture></p>
 
-### 🛠️ Tech Stack
-* **Frontend:** HTML5, CSS3, Vanilla JS, React/Next.js (Exploring)
-* **Backend & Tools:** Git, GitHub, RESTful APIs
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 612 total, current streak 6 days, longest 27 days" width="100%"></picture></p>
 
-### 📫 How to reach me:
-* 📧 **Email:** [mohamed.y.genedi@gmail.com](mailto:mohamed.y.genedi@gmail.com)
-* 💼 **LinkedIn:** [Mohamed Yasser](https://www.linkedin.com/in/mohamed-yasser-8a0b43278/)
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 4 repositories" width="100%"></picture></p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamed-y-genedi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Mohamed's GitHub stats" height="192px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-y-genedi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Langs" height="192px"/>
-</div>
+<p align="center"><a href="https://github.com/mohamed-y-genedi/personal-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="personal-portfolio — M5+ developer portfolio in vanilla HTML, CSS and JavaScript — bilingual English/Arabic with RTL flipping." width="49%"></picture></a><a href="https://github.com/mohamed-y-genedi/Jahbaz-Game-V3"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" alt="Jahbaz-Game-V3 — Quiz game built with Flutter and Dart." width="49%"></picture></a></p>
+
+<p align="center"><a href="https://github.com/mohamed-y-genedi/Culture-Challenge-Game"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" alt="Culture-Challenge-Game — Culture challenge quiz game built with Flutter and Dart." width="49%"></picture></a><a href="https://github.com/mohamed-y-genedi/Factorio-Arabic-Perfect-Patch"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-dark.svg" alt="Factorio-Arabic-Perfect-Patch — Python-based fix for Factorio's broken Arabic UI: RTL rendering, reshaped text and rich-text tags." width="49%"></picture></a></p>
+
+<p align="center"><a href="https://github.com/mohamed-y-genedi"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-dark.svg" alt="GitHub — https://github.com/mohamed-y-genedi" width="23%"></picture></a><a href="mailto:mohamed-y-genedi@users.noreply.github.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-dark.svg" alt="Email — mailto:mohamed-y-genedi@users.noreply.github.com" width="23%"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" alt="Footer — git push origin main, everything up-to-date" width="100%"></picture></p>
