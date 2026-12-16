@@ -1,0 +1,83 @@
+{
+  "username": "mohamed-y-genedi",
+  "name": "MOHAMED YASSER",
+  "role": "Full-Stack Developer & Systems Thinker",
+  "location": "EGYPT · M5+",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    {
+      "message": "Building M5+ personal portfolio — vanilla JS, bilingual EN/AR",
+      "date": "2026-04-03"
+    },
+    {
+      "message": "Shipping Flutter quiz games in Dart",
+      "date": "2026-03-13"
+    },
+    {
+      "message": "Culture Challenge game in Flutter",
+      "date": "2026-03-11"
+    },
+    {
+      "message": "Arabic RTL patch for Factorio, built with Python",
+      "date": "2026-02-16"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "HTML5",
+    "CSS",
+    "Dart",
+    "Flutter",
+    "Python",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "personal-portfolio",
+      "url": "https://github.com/mohamed-y-genedi/personal-portfolio",
+      "description": "M5+ developer portfolio in vanilla HTML, CSS and JavaScript — bilingual English/Arabic with RTL flipping.",
+      "language": "JavaScript",
+      "tags": [
+        "Vanilla JS",
+        "i18n",
+        "RTL"
+      ]
+    },
+    {
+      "name": "Jahbaz-Game-V3",
+      "url": "https://github.com/mohamed-y-genedi/Jahbaz-Game-V3",
+      "description": "Quiz game built with Flutter and Dart.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Game"
+      ]
+    },
+    {
+      "name": "Culture-Challenge-Game",
+      "url": "https://github.com/mohamed-y-genedi/Culture-Challenge-Game",
+      "description": "Culture challenge quiz game built with Flutter and Dart.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Game"
+      ]
+    },
+    {
+      "name": "Factorio-Arabic-Perfect-Patch",
+      "url": "https://github.com/mohamed-y-genedi/Factorio-Arabic-Perfect-Patch",
+      "description": "Python-based fix for Factorio's broken Arabic UI: RTL rendering, reshaped text and rich-text tags.",
+      "language": "Python",
+      "tags": [
+        "Arabic",
+        "RTL",
+        "Python"
+      ]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/mohamed-y-genedi",
+    "email": "mailto:mohamed-y-genedi@users.noreply.github.com"
+  }
+}
