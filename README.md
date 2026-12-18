@@ -6,7 +6,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 33 commits, 0 PRs, 0 issues, 0 stars, 6 repos" width="49%"></picture><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — Dart 40.0%, HTML 30.7%, JavaScript 12.7%, CSS 5.4%, other 11.2%" width="49%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 40 total, current streak 1 days, longest 1 days" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 40 total, current streak 0 days, longest 1 days" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 4 repositories" width="100%"></picture></p>
 
